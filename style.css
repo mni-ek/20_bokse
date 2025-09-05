@@ -57,6 +57,7 @@
 
 .box6 .content {
   /*Her skriver du koden og bruger fonten (minAndenFont)*/
+  font-family: "russianoregular";
 }
 
 /*-------------------------------boks 7--------------------------------*/
@@ -93,7 +94,8 @@
 
 .box12 .content {
   /*Her indsættes baggrundsbillede vha. background-image og background-size */
-
+  background-image: url(bg_images/himmel.jpeg);
+  background-size: cover;
   /*Her styles teksten*/
 }
 
@@ -124,12 +126,13 @@
 .box15 .content {
   /*Her indsættes de to baggrunde vha. background separeret af komma - husk at den der skal ligge øverst skal stå først*/
 
+  background-image: url(bg_images/blomst.png), linear-gradient(to right, #904e95, #e96443);
   /* størrelse på de to baggrunde separeret af komma */
-
+  background-size: 25%, 100%;
   /* skal baggrundsbilledet gentages? */
-
+  background-repeat: no-repeat, repeat;
   /* Hvor skal baggrundsbilledet placeres? */
-
+  background-position: right bottom;
   /*Her styles teksten*/
 }
 
@@ -137,7 +140,9 @@
 
 .box16 .content {
   /*Her indsættes gradient vha. background-image*/
-  background-image: repeating-radial-gradient(circle at 0 0, black, maroon, pink, white 40px);
+  /* background-image: repeating-radial-gradient(circle at 0 0, black, maroon, pink, white 40px); */
+
+  background: repeating-radial-gradient(circle at 0 0, black, maroon, pink, white 50px);
 }
 
 /*-------------------------------boks 17--------------------------------*/
